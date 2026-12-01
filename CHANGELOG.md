@@ -1,5 +1,8 @@
 # Änderungsprotokoll
 
+## 2026-12-01 (4)
+- `seo` 0.3.1: `seo-blog-writer` nach Praxistest geschärft: Kopf-Keyword statt Long-Tail ohne Volumen, keine Kannibalisierung mit Leistungsseiten, SERP-Fallback, Platzhalter statt erfundener Erfahrung/Preise, Zeichen zählen, neues Skript `scripts/lesbarkeit.py` (Flesch-DE, längste Sätze).
+
 ## 2026-12-01 (3)
 - `seo` 0.3.0: neuer Skill `seo-blog-writer` (eigenständig geschrieben) für belegte SEO-Blogartikel auf Deutsch.
 
