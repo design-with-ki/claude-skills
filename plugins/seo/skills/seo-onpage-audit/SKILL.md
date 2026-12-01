@@ -25,12 +25,20 @@ Ziel: ein kurzer, priorisierter Bericht mit konkreten Fixes, nicht eine Checklis
 **Indexierung** – `canonical` korrekt, kein versehentliches `noindex`, Seite in der Sitemap. Details: `seo-technical`.
 **Strukturierte Daten** – passender Typ vorhanden und valide? Details: `seo-schema-markup`.
 
-## 3. Daten nutzen, wenn verfügbar
-Gibt es DataForSEO-Tools (MCP), dann:
-- `on_page_instant_pages` oder `on_page_content_parsing` für die live Seite,
-- `on_page_lighthouse` für Performance/Best Practices,
-- `serp_organic_live_advanced` für die aktuelle SERP zum Fokus-Keyword (Wettbewerber, SERP-Features).
-Ohne Tools: Code bzw. HTML direkt lesen und das sagen. Keine Ranking- oder Suchvolumen-Zahlen erfinden.
+**Lokales SEO** (bei Dienstleistern mit Einzugsgebiet) – Ort im Title und in H1 oder Unterzeile, NAP (Name, Adresse, Telefon) einheitlich auf Seite, Impressum und Google-Unternehmensprofil, Seiten pro Leistung und ggf. pro Ort mit echtem Inhalt (keine Städte-Spam-Kopien). Zeigt die SERP ein Local Pack, ist das **Google-Unternehmensprofil** meist der größte Hebel – im Bericht ausdrücklich nennen.
+**CMS-Artefakte** – bei WordPress mit Rank Math/Yoast typisch: Startseite als `Article` mit „Verfasst von“/„Lesedauer“ in den Twitter-Tags, Autorenarchiv `/author/<loginname>/` verrät den Login-Namen, Menülinks auf `?page_id=…` statt auf die schöne URL, `SearchAction` ohne echte Suche.
+
+## 3. Daten beschaffen
+Direkter Abruf (curl, WebFetch) kann in Sandbox-Umgebungen blockiert sein, und Markdown-Konverter entfernen `<head>`, JSON-LD und Skripte. Mit DataForSEO-Tools (MCP) dann:
+- `on_page_instant_pages` mit `enable_javascript: true` liefert Title, Description, Überschriften, Canonical, OG-Tags, Wortzahl, Checks.
+- **Rohdaten per `custom_js`** im selben Aufruf, z. B.:
+  `meta={}; meta.lang=document.documentElement.lang; meta.ld=[...document.querySelectorAll('script[type="application/ld+json"]')].map(s=>s.textContent).join(' ||| ').slice(0,4000); meta;`
+  Ergebnis steht in `custom_js_response`. So lassen sich JSON-LD, `lang`, hreflang usw. prüfen.
+- `on_page_lighthouse` – **misst nur Desktop**. Mobile Werte separat (PageSpeed Insights/CrUX) prüfen oder als offen markieren.
+- `serp_organic_live_advanced` mit `location_name` des Ziellands für die SERP zum Fokus-Keyword (Local Pack, AI Overview, Verzeichnisse?).
+- `on_page_content_parsing` scheitert gelegentlich; dann instant_pages + custom_js nutzen.
+- `robots.txt` und Sitemaps lassen sich per WebFetch lesen (reiner Text/XML).
+Keine Ranking- oder Suchvolumen-Zahlen erfinden. Fehlende Daten als offen kennzeichnen.
 
 ## 4. Bericht
-Tabelle mit Spalten: Priorität (Hoch/Mittel/Niedrig), Seite/Fundstelle, Problem, Fix. Hoch = verhindert Indexierung oder trifft die Suchintention nicht. Danach maximal 3 Sätze Gesamteinschätzung. Wenn der Nutzer zustimmt, Fixes direkt im Code umsetzen.
+Tabelle mit Spalten: Priorität (Hoch/Mittel/Niedrig), Seite/Fundstelle, Problem, Fix. Hoch = verhindert Indexierung, trifft die Suchintention nicht oder zielt auf ein Keyword ohne Suchvolumen. Auch Gutes kurz nennen (z. B. sehr gute Ladezeit), damit niemand funktionierende Dinge umbaut. Danach maximal 3 Sätze Gesamteinschätzung. Wenn der Nutzer zustimmt, Fixes direkt im Code umsetzen.

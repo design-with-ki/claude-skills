@@ -23,8 +23,15 @@ description: Erstellt und prüft strukturierte Daten (Schema.org als JSON-LD) f�
 | Veranstaltung | `Event` mit `startDate`, `location`, `eventStatus` |
 | FAQ | `FAQPage` – Google zeigt FAQ-Rich-Results seit 2023 nur noch für wenige autoritative Seiten; trotzdem nützlich für KI-Suche (AEO), aber keine Rich-Result-Erwartung wecken |
 
+## Typische Fehler aus SEO-Plugins (WordPress: Rank Math, Yoast)
+- Startseite oder Leistungsseiten als `Article` ausgezeichnet (Standard-Schema für „Beiträge“ auf Seiten übertragen). Für Dienstleister richtig: `ProfessionalService`/`LocalBusiness` bzw. `Service`, im Plugin den Schema-Typ der Seite ändern.
+- `Organization` ohne `address`, `telephone`, `areaServed`, `sameAs` (Google-Profil, LinkedIn …), obwohl die Daten im Impressum stehen.
+- `Person` mit Login-Namen in der URL (`/author/<login>/`) und Gravatar statt echtem Foto.
+- `SearchAction` (Sitelinks-Suchfeld) ohne funktionierende Suche – entfernen.
+- Logo nur als 150×150-Thumbnail; Google empfiehlt mind. 112×112, besser das Original-Logo.
+
 ## Ablauf
-1. Seitentypen im Projekt bestimmen und bestehendes Markup finden (`application/ld+json` suchen).
+1. Seitentypen im Projekt bestimmen und bestehendes Markup finden (`application/ld+json` suchen). Bei live Seiten ohne Code-Zugriff: DataForSEO `on_page_instant_pages` mit `custom_js` (siehe `seo-onpage-audit`) liest das JSON-LD aus.
 2. Fehlendes oder fehlerhaftes Markup als Komponente/Template umsetzen (z. B. `<JsonLd data={...} />`, bei Next.js im `head`/Metadata).
 3. Validieren: JSON syntaktisch prüfen, dann den Nutzer auf den Rich-Results-Test (search.google.com/test/rich-results) und validator.schema.org hinweisen bzw. selbst testen, wenn ein Browser verfügbar ist.
 4. Kurz berichten: welche Seiten welches Markup haben, was noch fehlt.

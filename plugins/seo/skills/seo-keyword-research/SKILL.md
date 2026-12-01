@@ -25,6 +25,12 @@ Ergebnis: eine priorisierte Keyword-Liste, gruppiert in Themencluster, je Cluste
 
 Sparsam abfragen: Seeds bündeln, `limit` setzen, Kosten im Blick. Ohne Tools: Liste als Hypothese liefern und sagen, dass Volumen fehlen.
 
+**Erfahrungswerte:**
+- **Lokale Anbieter:** `keyword_ideas` driftet in die Kategorie ab und liefert z. B. „webdesign münchen“ statt Orte im Einzugsgebiet. Besser eine explizite Liste *Leistung × Orte* bauen (Kreis, Städte, Nachbarorte, „in der Nähe“-Varianten) und mit `kw_data_google_ads_search_volume` abfragen. Fehlt ein Keyword in der Antwort, hat es **kein messbares Volumen** – das ist ein Ergebnis, kein Fehler.
+- Regionsbegriffe („Hochtaunuskreis“) werden oft kaum gesucht; Städtenamen schon. Prüfen, bevor Title und H1 darauf ausgerichtet werden.
+- **Neue Domains** (wenige Monate alt) liefern bei `ranked_keywords` und `domain_rank_overview` leere Ergebnisse. Dann SERP-Stichproben mit `serp_organic_live_advanced` machen statt „rankt nirgends“ zu folgern.
+- SERP-Typ beachten: Local Pack + Verzeichnisse (Das Örtliche, 11880 …) oben → Google-Unternehmensprofil und Branchenbucheinträge zählen mehr als reine On-Page-Optimierung.
+
 ## 3. Auswerten
 - Filtern: irrelevante Begriffe, falscher Intent, Marken von Wettbewerbern (außer Vergleichsseiten).
 - Clustern: Keywords, die dieselbe SERP/Intention teilen, gehören auf eine Seite. Bei Zweifel SERP-Überschneidung der Top-10 prüfen.

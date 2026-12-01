@@ -25,9 +25,15 @@ Ziele (75. Perzentil, mobil): **LCP ≤ 2,5 s**, **INP ≤ 200 ms**, **CLS ≤ 0
 - LCP: Hero-Bild priorisieren (`fetchpriority="high"`, kein Lazy Loading), Bildgrößen/Formate, Server-Antwortzeit, render-blockierendes CSS/JS reduzieren, Schriften selbst hosten mit `font-display: swap` und Preload.
 - INP: lange Tasks aufteilen, Drittanbieter-Skripte (Tracking, Chat) verzögern, Hydration reduzieren.
 - CLS: `width`/`height` bzw. `aspect-ratio` für Medien, Platz für Banner/Embeds reservieren.
-- Messen: Felddaten (CrUX/Search Console) vor Labordaten. Mit DataForSEO-MCP: `on_page_lighthouse`; sonst Lighthouse/PageSpeed Insights.
+- Messen: Felddaten (CrUX/Search Console) vor Labordaten. Mit DataForSEO-MCP: `on_page_lighthouse` – **nur Desktop**, mobile Werte (die für das Ranking zählen) separat über PageSpeed Insights prüfen oder als offen markieren. Neue Seiten haben noch keine CrUX-Felddaten.
 
-## 4. Relaunch/Migration
+## 4. WordPress-Spezifisches
+- Autorenarchive (`/author/<login>/`) bei Ein-Personen-Seiten deaktivieren oder auf `noindex`; sie verraten zudem den Login-Namen.
+- Menülinks auf `?page_id=…` durch Permalinks ersetzen.
+- Anhangseiten (Attachment-URLs) auf die Datei bzw. Elternseite umleiten (Rank Math/Yoast-Einstellung).
+- Pflichtseiten wie Impressum/Datenschutz dürfen indexiert sein oder `noindex` haben; beides ist ok, nur konsequent.
+
+## 5. Relaunch/Migration
 Vorher: alle alten URLs erfassen (Sitemap, Crawl, Analytics, Backlinks), 1:1-Weiterleitungsplan, Rankings sichern. Nachher: 404-Monitoring, Sitemap neu einreichen, Search Console beobachten.
 
 ## Ausgabe
