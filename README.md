@@ -7,7 +7,7 @@ Private Sammlung von Claude-Skills für Webseiten, UI und SEO. Das Repo ist ein 
 | `web-quality` | better-accessibility, better-typography, better-layout, better-colors, better-writing, better-ui, better-motion, better-interface, interface-review | jakubkrehel/skills (MIT) |
 | `web-motion` | emil-design-eng, review-animations, animation-performance, choreograph, mobile-native, break-ui | emilkowalski/skills (MIT) |
 | `landing-pages` | landing-page-design (+ DACH-Ergänzungen) | elayadesign/ai-design-skills (MIT), angepasst |
-| `seo` | seo-onpage-audit, seo-keyword-research, seo-schema-markup, seo-technical | eigene Skills |
+| `seo` | seo-onpage-audit, seo-keyword-research, seo-schema-markup, seo-technical, seo-blog-writer | eigene Skills |
 
 Herkunft, Version und Änderungen jedes Skills stehen in [SOURCES.md](SOURCES.md).
 

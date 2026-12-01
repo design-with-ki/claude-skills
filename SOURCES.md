@@ -24,3 +24,4 @@ Status: **original** = unverändert übernommen, **angepasst** = von uns geände
 | seo | seo-keyword-research | – | – | MIT | eigen | nutzt DataForSEO-MCP, falls vorhanden |
 | seo | seo-schema-markup | – | – | MIT | eigen | |
 | seo | seo-technical | – | – | MIT | eigen | |
+| seo | seo-blog-writer | – | – | MIT | eigen | eigenständig neu geschrieben, ohne Text aus fremden Vorlagen |

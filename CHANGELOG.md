@@ -1,5 +1,8 @@
 # Änderungsprotokoll
 
+## 2026-12-01 (3)
+- `seo` 0.3.0: neuer Skill `seo-blog-writer` (eigenständig geschrieben) für belegte SEO-Blogartikel auf Deutsch.
+
 ## 2026-12-01 (2)
 - `seo` 0.2.0: Erkenntnisse aus dem Praxistest an visibilix.de eingearbeitet: Datenbeschaffung per DataForSEO `custom_js` (JSON-LD, lang), Lighthouse misst nur Desktop, lokale Keyword-Recherche über explizite Leistung×Ort-Listen, leere Labs-Daten bei neuen Domains, Local Pack → Google-Unternehmensprofil, typische Rank-Math/Yoast-Schemafehler, WordPress-Spezifika.
 
