@@ -1,0 +1,7 @@
+{
+  "name": "landing-pages",
+  "description": "Landingpages mit hoher Conversion inkl. DACH-Ergänzungen (Basis: elayadesign/ai-design-skills).",
+  "version": "1.0.0",
+  "author": { "name": "Giuseppe" },
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "skills-bibliothek",
+  "description": "Private Claude-Skill-Bibliothek für Webseiten, UI und SEO. Plugins pro Thema, pro Projekt einzeln installierbar.",
+  "owner": { "name": "Giuseppe" },
+  "plugins": [
+    {
+      "name": "web-quality",
+      "source": "./plugins/web-quality",
+      "description": "Barrierefreiheit (WCAG 2.2), Typografie, Layout, Farben, UI-Texte, UI-Feinschliff, Motion und Interface-Reviews."
+    },
+    {
+      "name": "web-motion",
+      "source": "./plugins/web-motion",
+      "description": "Animationen auf hohem Niveau: Design-Engineering-Prinzipien, Animations-Review, Performance, Choreografie, native Mobile-Haptik, UI-Stresstests."
+    },
+    {
+      "name": "landing-pages",
+      "source": "./plugins/landing-pages",
+      "description": "Landingpages mit hoher Conversion: Aufbau, Texte, visuelle Regeln, SEO/AEO, mit Ergänzungen für den DACH-Markt."
+    },
+    {
+      "name": "seo",
+      "source": "./plugins/seo",
+      "description": "On-Page-SEO-Audit, Keyword-Recherche (DataForSEO), strukturierte Daten (Schema.org) und technisches SEO."
+    }
+  ]
+}

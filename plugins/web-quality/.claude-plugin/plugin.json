@@ -1,0 +1,7 @@
+{
+  "name": "web-quality",
+  "description": "Barrierefreiheit, Typografie, Layout, Farben, UI-Texte, UI-Feinschliff, Motion und Interface-Reviews (Basis: jakubkrehel/skills).",
+  "version": "1.0.0",
+  "author": { "name": "Giuseppe" },
+  "license": "MIT"
+}

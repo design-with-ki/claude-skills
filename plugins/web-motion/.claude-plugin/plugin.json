@@ -1,0 +1,7 @@
+{
+  "name": "web-motion",
+  "description": "Animations-Skills (Basis: emilkowalski/skills).",
+  "version": "1.0.0",
+  "author": { "name": "Giuseppe" },
+  "license": "MIT"
+}
