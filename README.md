@@ -15,7 +15,7 @@ Herkunft, Version und Änderungen jedes Skills stehen in [SOURCES.md](SOURCES.md
 
 ### Variante A: einmalig in Claude Code (pro Rechner)
 ```
-/plugin marketplace add <dein-github-name>/claude-skills
+/plugin marketplace add design-with-ki/claude-skills
 /plugin install seo@skills-bibliothek
 /plugin install landing-pages@skills-bibliothek
 ```
@@ -27,7 +27,7 @@ In `.claude/settings.json` des Projekts:
 {
   "extraKnownMarketplaces": {
     "skills-bibliothek": {
-      "source": { "source": "github", "repo": "<dein-github-name>/claude-skills" }
+      "source": { "source": "github", "repo": "design-with-ki/claude-skills" }
     }
   },
   "enabledPlugins": {
